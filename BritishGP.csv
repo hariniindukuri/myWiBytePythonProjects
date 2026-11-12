@@ -1,27 +1,27 @@
-Year,Champion,Country
-2000,David Coulthard,United Kingdom
-2001,Mika Hakkinen,Finland
-2002,Michael Schumacher,Germany
-2003,Rubens Barrichello,Brazil
-2004,Michael Schumacher,Germany
-2005,Juan Pablo Montoya,Colombia
-2006,Fernando Alonso,Spain
-2007,Kimi Raikkonen,Finland
-2008,Lewis Hamilton,United Kingdom
-2009,Sebastian Vettel,Germany
-2010,Mark Webber,Australia
-2011,Fernando Alonso,Spain
-2012,Mark Webber,Australia
-2013,Nico Rosberg,Germany
-2014,Lewis Hamilton,United Kingdom
-2015,Lewis Hamilton,United Kingdom
-2016,Lewis Hamilton,United Kingdom
-2017,Lewis Hamilton,United Kingdom
-2018,Sebastian Vettel,Germany
-2019,Lewis Hamilton,United Kingdom
-2020,Lewis Hamilton,United Kingdom
-2021,Lewis Hamilton,United Kingdom
-2022,Carlos Sainz,Spain
-2023,Max Verstappen,Netherlands
-2024,Lewis Hamilton,United Kingdom
-2025,Lando Norris,United Kingdom
+Year,Champion,Country,Team,Team Principal
+2000,David Coulthard,United Kingdom,McLaren,Ron Dennis
+2001,Mika Hakkinen,Finland,McLaren,Ron Dennis
+2002,Michael Schumacher,Germany,Ferrari,Jean Todt
+2003,Rubens Barrichello,Brazil,Ferrari,Jean Todt
+2004,Michael Schumacher,Germany,Ferrari,Jean Todt
+2005,Juan Pablo Montoya,Colombia,McLaren,Ron Dennis
+2006,Fernando Alonso,Spain,Renault,Flavio Briatore
+2007,Kimi Raikkonen,Finland,Ferrari,Jean Todt
+2008,Lewis Hamilton,United Kingdom,McLaren,Ron Dennis
+2009,Sebastian Vettel,Germany,Red Bull Racing,Christian Horner
+2010,Mark Webber,Australia,Red Bull Racing,Christian Horner
+2011,Fernando Alonso,Spain,Ferrari,Stefano Domenicali
+2012,Mark Webber,Australia,Red Bull Racing,Christian Horner
+2013,Nico Rosberg,Germany,Mercedes,Ross Brawn
+2014,Lewis Hamilton,United Kingdom,Mercedes,Toto Wolff
+2015,Lewis Hamilton,United Kingdom,Mercedes,Toto Wolff
+2016,Lewis Hamilton,United Kingdom,Mercedes,Toto Wolff
+2017,Lewis Hamilton,United Kingdom,Mercedes,Toto Wolff
+2018,Sebastian Vettel,Germany,Ferrari,Maurizio Arrivabene
+2019,Lewis Hamilton,United Kingdom,Mercedes,Toto Wolff
+2020,Lewis Hamilton,United Kingdom,Mercedes,Toto Wolff
+2021,Lewis Hamilton,United Kingdom,Mercedes,Toto Wolff
+2022,Carlos Sainz,Spain,Ferrari,Mattia Binotto
+2023,Max Verstappen,Netherlands,Red Bull Racing,Christian Horner
+2024,Lewis Hamilton,United Kingdom,Mercedes,Toto Wolff
+2025,Lando Norris,United Kingdom,McLaren,Andrea Stella

@@ -197,13 +197,9 @@ def comparative_analysis_3(monaco, british, italian):
 
 
 def analyze_teams(all_data):
-
     team_wins = {}
-
     for race in all_data:
-
         team = race['Team']
-
         if team in team_wins:
             team_wins[team] = team_wins[team] + 1
 
@@ -231,6 +227,27 @@ def analyze_teams(all_data):
     print_table(team_info_list)
 
 
+
+
+# Creating a function to analyze and display all wins of the team as number of wins under each principal.
+def team_wins_under_all_principals(all_data):
+    #team_wins_by_principal is going to contain a key of each team name with their values as a nested dictionary of each principal and the wins under them.
+    team_wins_by_principal = {}
+    for race in all_data:
+        team = race['Team']
+        principal = race['Team Principal']
+        #Check if the team is in the dictionary, or else, add it as a key with an empty dictionary as its value.
+        if team not in team_wins_by_principal:
+            team_wins_by_principal[team] = {}         
+
+        if principal not in team_wins_by_principal[team]:
+            team_wins_by_principal[team][principal] = 1
+        else:
+            team_wins_by_principal[team][principal] = team_wins_by_principal[team][principal] + 1 
+    return team_wins_by_principal
+
+
+       
 def analyze_team_principals(all_data):
 
     principal_wins = {}
@@ -265,6 +282,7 @@ def analyze_team_principals(all_data):
     print_line("Total number of Team Principals: " + str(len(principal_wins)) + "\n\n")
 
     print_table(principal_info_list)
+
 
 
 initialize()
@@ -332,6 +350,28 @@ if choice2 == 'yes' or choice2 == 'y':
 else:
 
     print("\nTeam and Team Principal analysis skipped.")
+
+choice3 = input("\nWould you like to see the number of wins for each team under each principal? (Yes/No): ")
+
+if choice3 == 'yes' or choice3 == 'y':
+
+    print("\nPerforming analysis of team wins under each principal...")
+
+    team_principal_wins = team_wins_under_all_principals(all_data)
+
+    print_line("\n\nTEAM WINS UNDER EACH PRINCIPAL ANALYSIS\n")
+    print_line("-------------------------------------------\n")
+
+    for team, principals in team_principal_wins.items():
+        print_line(f"Team: {team}\n")
+        for principal, wins in principals.items():
+            print_line(f"  Principal: {principal}, Wins: {wins}\n")
+        print_line("\n")
+
+    print("\nTeam wins under each principal analysis completed!")
+else:
+    
+    print("\nTeam wins under each principal analysis skipped.")
 
 
 print("\nAll analysis completed!")

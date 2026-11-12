@@ -1,26 +1,26 @@
-Year,Champion,Country
-2000,David Coulthard,United Kingdom
-2001,Michael Schumacher,Germany
-2002,David Coulthard,United Kingdom
-2003,Juan Pablo Montoya,Colombia
-2004,Jarno Trulli,Italy
-2005,Kimi Raikkonen,Finland
-2006,Fernando Alonso,Spain
-2007,Fernando Alonso,Spain
-2008,Lewis Hamilton,United Kingdom
-2009,Jenson Button,United Kingdom
-2010,Mark Webber,Australia
-2011,Sebastian Vettel,Germany
-2012,Mark Webber,Australia
-2013,Nico Rosberg,Germany
-2014,Nico Rosberg,Germany
-2015,Nico Rosberg,Germany
-2016,Lewis Hamilton,United Kingdom
-2017,Sebastian Vettel,Germany
-2018,Daniel Ricciardo,Australia
-2019,Lewis Hamilton,United Kingdom
-2021,Max Verstappen,Netherlands
-2022,Sergio Perez,Mexico
-2023,Max Verstappen,Netherlands
-2024,Charles Leclerc,Monaco
-2025,Lando Norris,United Kingdom
+Year,Champion,Country,Team,Team Principal
+2000,David Coulthard,United Kingdom,McLaren,Ron Dennis
+2001,Michael Schumacher,Germany,Ferrari,Jean Todt
+2002,David Coulthard,United Kingdom,McLaren,Ron Dennis
+2003,Juan Pablo Montoya,Colombia,Williams,Frank Williams
+2004,Jarno Trulli,Italy,Renault,Flavio Briatore
+2005,Kimi Raikkonen,Finland,McLaren,Ron Dennis
+2006,Fernando Alonso,Spain,Renault,Flavio Briatore
+2007,Fernando Alonso,Spain,McLaren,Ron Dennis
+2008,Lewis Hamilton,United Kingdom,McLaren,Ron Dennis
+2009,Jenson Button,United Kingdom,Brawn GP,Ross Brawn
+2010,Mark Webber,Australia,Red Bull Racing,Christian Horner
+2011,Sebastian Vettel,Germany,Red Bull Racing,Christian Horner
+2012,Mark Webber,Australia,Red Bull Racing,Christian Horner
+2013,Nico Rosberg,Germany,Mercedes,Ross Brawn
+2014,Nico Rosberg,Germany,Mercedes,Toto Wolff
+2015,Nico Rosberg,Germany,Mercedes,Toto Wolff
+2016,Lewis Hamilton,United Kingdom,Mercedes,Toto Wolff
+2017,Sebastian Vettel,Germany,Ferrari,Maurizio Arrivabene
+2018,Daniel Ricciardo,Australia,Red Bull Racing,Christian Horner
+2019,Lewis Hamilton,United Kingdom,Mercedes,Toto Wolff
+2021,Max Verstappen,Netherlands,Red Bull Racing,Christian Horner
+2022,Sergio Perez,Mexico,Red Bull Racing,Christian Horner
+2023,Max Verstappen,Netherlands,Red Bull Racing,Christian Horner
+2024,Charles Leclerc,Monaco,Ferrari,Fred Vasseur
+2025,Lando Norris,United Kingdom,McLaren,Andrea Stella
