@@ -1,0 +1,26 @@
+import turtle
+
+t = turtle.Turtle()
+
+t.penup()
+clr = 'red'
+
+def draw_sq(x, y, clr):
+    t.penup()
+    t.goto(x, y)
+    t.setheading(0)
+    t.pendown()
+    t.fillcolor(clr)
+    t.begin_fill()
+    for _ in range(4):
+        t.forward(20)
+        t.left(90)
+    t.end_fill()
+    t.penup()
+
+for kk in range(8):
+    t.goto(100 - 40*kk, 40)
+    t.write('b' + str(kk))
+    draw_sq(100 - 40*kk, 0, 'white')
+
+turtle.mainloop()
