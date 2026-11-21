@@ -20,10 +20,17 @@ print("Animal: ", animal)
 print("Characteristics: ", characteristics)
 
 #Ask user if they want to learn about another animal
+#Also make sure that the same animal is not repeated in the next round
+previous_animal = animal
 while True:
     user_input = input("Do you want to learn about another animal? (yes/no): ")
     if user_input.lower() == 'yes':
-        animal, characteristics = random.choice(list(animals.items()))
+        # Ensure the same animal is not selected again
+        while True:
+            animal, characteristics = random.choice(list(animals.items()))
+            if animal != previous_animal:
+                previous_animal = animal
+                break
         print("Animal: ", animal)
         print("Characteristics: ", characteristics)
     elif user_input.lower() == 'no':
