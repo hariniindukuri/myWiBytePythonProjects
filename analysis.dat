@@ -8,22 +8,22 @@ Total wins: 25
 Unique winners: 16
 
 Name                Country             Wins                Years won           
+Sebastian Vettel    Germany             2                   ['2011', '2017']    
+Charles Leclerc     Monaco              1                   ['2024']            
+Kimi Raikkonen      Finland             1                   ['2005']            
+Nico Rosberg        Germany             3                   ['2013', '2014', '2015']
 Jenson Button       United Kingdom      1                   ['2009']            
 Daniel Ricciardo    Australia           1                   ['2018']            
-Nico Rosberg        Germany             3                   ['2013', '2014', '2015']
-Sergio Perez        Mexico              1                   ['2022']            
 Fernando Alonso     Spain               2                   ['2006', '2007']    
+Max Verstappen      Netherlands         2                   ['2021', '2023']    
+Michael Schumacher  Germany             1                   ['2001']            
+Sergio Perez        Mexico              1                   ['2022']            
 Lewis Hamilton      United Kingdom      3                   ['2008', '2016', '2019']
 Lando Norris        United Kingdom      1                   ['2025']            
-Kimi Raikkonen      Finland             1                   ['2005']            
 David Coulthard     United Kingdom      2                   ['2000', '2002']    
-Jarno Trulli        Italy               1                   ['2004']            
-Sebastian Vettel    Germany             2                   ['2011', '2017']    
-Mark Webber         Australia           2                   ['2010', '2012']    
 Juan Pablo Montoya  Colombia            1                   ['2003']            
-Michael Schumacher  Germany             1                   ['2001']            
-Max Verstappen      Netherlands         2                   ['2021', '2023']    
-Charles Leclerc     Monaco              1                   ['2024']            
+Mark Webber         Australia           2                   ['2010', '2012']    
+Jarno Trulli        Italy               1                   ['2004']            
 
 
 
@@ -33,39 +33,39 @@ Total wins: 26
 Unique winners: 14
 
 Name                Country             Wins                Years won           
+Sebastian Vettel    Germany             2                   ['2009', '2018']    
+Kimi Raikkonen      Finland             1                   ['2007']            
+Carlos Sainz        Spain               1                   ['2022']            
+Rubens Barrichello  Brazil              1                   ['2003']            
 Nico Rosberg        Germany             1                   ['2013']            
 Fernando Alonso     Spain               2                   ['2006', '2011']    
-Lewis Hamilton      United Kingdom      9                   ['2008', '2014', '2015', '2016', '2017', '2019', '2020', '2021', '2024']
-Lando Norris        United Kingdom      1                   ['2025']            
-Kimi Raikkonen      Finland             1                   ['2007']            
-David Coulthard     United Kingdom      1                   ['2000']            
-Sebastian Vettel    Germany             2                   ['2009', '2018']    
-Mark Webber         Australia           2                   ['2010', '2012']    
-Juan Pablo Montoya  Colombia            1                   ['2005']            
-Michael Schumacher  Germany             2                   ['2002', '2004']    
-Mika Hakkinen       Finland             1                   ['2001']            
-Rubens Barrichello  Brazil              1                   ['2003']            
 Max Verstappen      Netherlands         1                   ['2023']            
-Carlos Sainz        Spain               1                   ['2022']            
+Michael Schumacher  Germany             2                   ['2002', '2004']    
+Lewis Hamilton      United Kingdom      9                   ['2008', '2014', '2015', '2016', '2017', '2019', '2020', '2021', '2024']
+Mika Hakkinen       Finland             1                   ['2001']            
+Lando Norris        United Kingdom      1                   ['2025']            
+David Coulthard     United Kingdom      1                   ['2000']            
+Juan Pablo Montoya  Colombia            1                   ['2005']            
+Mark Webber         Australia           2                   ['2010', '2012']    
 
 
 
 TWO-WAY COMPARATIVE ANALYSIS
 -------------------------------------------
 Winners who have won either Grand Prix: 19
-Daniel Ricciardo , Sergio Perez , Fernando Alonso , Lando Norris , David Coulthard , Jarno Trulli , Michael Schumacher , Max Verstappen , Charles Leclerc , Carlos Sainz , Jenson Button , Nico Rosberg , Lewis Hamilton , Kimi Raikkonen , Sebastian Vettel , Mark Webber , Juan Pablo Montoya , Mika Hakkinen , Rubens Barrichello , 
+Sebastian Vettel , Charles Leclerc , Kimi Raikkonen , Nico Rosberg , Daniel Ricciardo , Max Verstappen , Sergio Perez , Lewis Hamilton , David Coulthard , Juan Pablo Montoya , Mark Webber , Jarno Trulli , Carlos Sainz , Rubens Barrichello , Fernando Alonso , Michael Schumacher , Lando Norris , Mika Hakkinen , Jenson Button , 
 
 Winners who have won both Grand Prix: 11
-Nico Rosberg , Fernando Alonso , Lewis Hamilton , Lando Norris , Kimi Raikkonen , David Coulthard , Sebastian Vettel , Mark Webber , Juan Pablo Montoya , Michael Schumacher , Max Verstappen , 
+Sebastian Vettel , Kimi Raikkonen , Nico Rosberg , Max Verstappen , Fernando Alonso , Michael Schumacher , Lewis Hamilton , Lando Norris , David Coulthard , Juan Pablo Montoya , Mark Webber , 
 
 Winners who have won only the first Grand Prix: 5
-Jenson Button , Daniel Ricciardo , Sergio Perez , Jarno Trulli , Charles Leclerc , 
+Charles Leclerc , Daniel Ricciardo , Sergio Perez , Jenson Button , Jarno Trulli , 
 
 Winners who have won only the second Grand Prix: 3
-Mika Hakkinen , Rubens Barrichello , Carlos Sainz , 
+Rubens Barrichello , Mika Hakkinen , Carlos Sainz , 
 
 Winners who have won only one of the Grand Prix: 8
-Jenson Button , Daniel Ricciardo , Sergio Perez , Charles Leclerc , Jarno Trulli , Mika Hakkinen , Rubens Barrichello , Carlos Sainz , 
+Charles Leclerc , Carlos Sainz , Rubens Barrichello , Jenson Button , Daniel Ricciardo , Sergio Perez , Mika Hakkinen , Jarno Trulli , 
 
 
 Reporting for Italian GP:
@@ -74,24 +74,24 @@ Total wins: 26
 Unique winners: 11
 
 Name                Country             Wins                Years won           
-Daniel Ricciardo    Australia           1                   ['2021']            
-Nico Rosberg        Germany             1                   ['2016']            
-Fernando Alonso     Spain               2                   ['2007', '2010']    
-Lewis Hamilton      United Kingdom      5                   ['2012', '2014', '2015', '2017', '2018']
 Sebastian Vettel    Germany             3                   ['2008', '2011', '2013']
-Pierre Gasly        France              1                   ['2020']            
-Juan Pablo Montoya  Colombia            2                   ['2001', '2005']    
-Michael Schumacher  Germany             3                   ['2000', '2003', '2006']
-Rubens Barrichello  Brazil              3                   ['2002', '2004', '2009']
-Max Verstappen      Netherlands         3                   ['2022', '2023', '2025']
 Charles Leclerc     Monaco              2                   ['2019', '2024']    
+Rubens Barrichello  Brazil              3                   ['2002', '2004', '2009']
+Nico Rosberg        Germany             1                   ['2016']            
+Pierre Gasly        France              1                   ['2020']            
+Daniel Ricciardo    Australia           1                   ['2021']            
+Fernando Alonso     Spain               2                   ['2007', '2010']    
+Max Verstappen      Netherlands         3                   ['2022', '2023', '2025']
+Michael Schumacher  Germany             3                   ['2000', '2003', '2006']
+Lewis Hamilton      United Kingdom      5                   ['2012', '2014', '2015', '2017', '2018']
+Juan Pablo Montoya  Colombia            2                   ['2001', '2005']    
 
 
 
 THREE-WAY COMPARATIVE ANALYSIS
 -------------------------------------------
 Winners who have won ALL THREE Grand Prix: 7
-Nico Rosberg , Fernando Alonso , Lewis Hamilton , Sebastian Vettel , Juan Pablo Montoya , Michael Schumacher , Max Verstappen , 
+Sebastian Vettel , Nico Rosberg , Max Verstappen , Fernando Alonso , Michael Schumacher , Lewis Hamilton , Juan Pablo Montoya , 
 
 Winners who have won ONLY Monaco GP: 3
 Jenson Button , Sergio Perez , Jarno Trulli , 
@@ -103,13 +103,13 @@ Winners who have won ONLY Italian GP: 1
 Pierre Gasly , 
 
 Winners who have won BOTH Monaco and British GP: 4
-Mark Webber , Lando Norris , Kimi Raikkonen , David Coulthard , 
+Lando Norris , David Coulthard , Mark Webber , Kimi Raikkonen , 
 
 Winners who have won BOTH British and Italian GP: 1
 Rubens Barrichello , 
 
 Winners who have won BOTH Italian and Monaco GP: 2
-Daniel Ricciardo , Charles Leclerc , 
+Charles Leclerc , Daniel Ricciardo , 
 
 
 
